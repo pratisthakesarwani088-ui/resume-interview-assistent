@@ -48,8 +48,8 @@ class ChatMessageRole:
 # ---------------------------------------------------------------------------
 class GeneratedQuestions(BaseModel):
     questions: List[str] = Field(
-        min_length=10,
-        max_length=15,
+        min_length=3,
+        max_length=4,
         description="Theory-only interview questions tailored to the role and resume.",
     )
 
@@ -116,7 +116,7 @@ the record below.
 Keep the tone natural, warm, and conversational — like a mentor debriefing
 them right after the interview, not a robotic report."""
 
-INTERVIEWER_QUESTIONS_PROMPT = """Generate 10-15 personalized interview questions for a candidate
+INTERVIEWER_QUESTIONS_PROMPT = """Generate 3-4 personalized interview questions for a candidate
 applying to the role of "{role}".
 
 Strict rules:

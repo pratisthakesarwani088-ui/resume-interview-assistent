@@ -80,7 +80,7 @@ export default function InterviewPanel({ roleOptions }) {
     return (
       <div className="max-w-sm">
         <p className="mb-4 text-sm text-slate-400">
-          Pick a role and start a 10-15 question theory-only mock interview based on your resume.
+          Pick a role and start a 3-4 question theory-only mock interview based on your resume.
         </p>
         <form onSubmit={handleStart} className="space-y-3">
           <select

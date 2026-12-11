@@ -66,8 +66,8 @@ class ResumeAnalysisResponse(BaseModel):
 
 class GeneratedQuestionsResponse(BaseModel):
     questions: List[str] = Field(
-        min_length=10,
-        max_length=15,
+        min_length=3,
+        max_length=4,
         description="Theory-only interview questions tailored to the role and resume.",
     )
 
